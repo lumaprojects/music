@@ -1,5 +1,6 @@
 [
   {
+    "id": "1",
     "title": "Dreams",
     "artist": "Lost Sky",
     "url": "https://lumaprojects.github.io/music/assets/audio/ncs/dreams.mp3",
@@ -7,6 +8,7 @@
     "license": "NoCopyrightSounds"
   },
   {
+    "id": "2",
     "title": "Windows",
     "artist": "K-391",
     "url": "https://lumaprojects.github.io/music/assets/audio/k391/windows.mp3",
@@ -14,6 +16,7 @@
     "license": "RoyaltyFreeMusic"
   },
   {
+    "id": "3",
     "title": "Lost In The Middle",
     "artist": "Mara Necia, T & Sugah",
     "url": "https://lumaprojects.github.io/music/assets/audio/ncs/LITM.mp3",
